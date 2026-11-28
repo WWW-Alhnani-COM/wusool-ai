@@ -236,14 +236,14 @@ export function ContactPage() {
                 text-ink-faint
               "
             >
-              <span>الضيافة</span>
+              <span>التجارة والصناعة</span>
 
               <span
                 aria-hidden="true"
                 className="h-1 w-1 rounded-full bg-brass/60"
               />
 
-              <span>السياحة</span>
+              <span>العقارات والخدمات</span>
 
               <span
                 aria-hidden="true"
